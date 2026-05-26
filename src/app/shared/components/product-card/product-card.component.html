@@ -1,0 +1,15 @@
+
+<div class="card mb-4">
+    <div class="card-header font-weight-bold">
+        {{prodObj.pName}}
+    </div>
+    <div class="card-body">
+        {{prodObj.pInfo}}
+        <strong>{{ prodObj.pStatus }}</strong>
+    </div>
+    <div class="card-footer d-flex justify-content-between" >
+        <button (click)="onUpdate(prodObj, 'InProgress')" mat-raised-button color="primary">InProgress</button>
+        <button (click)="onUpdate(prodObj,'Dispatched')" mat-raised-button color="accent">Dispatched</button>
+        <button (click)="onUpdate(prodObj, 'Delivered')" mat-raised-button color="warn">Delivered</button>
+    </div>
+</div>
